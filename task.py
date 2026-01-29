@@ -1,3 +1,7 @@
-a = int(input())
-b = int(input())
-print(a if a>b else b)
+n = int(input())
+if n>0:
+    print("плюс")
+elif n<0:
+    print("минус")
+else:
+    print("ноль")
