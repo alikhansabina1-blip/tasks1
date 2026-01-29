@@ -1,4 +1,4 @@
-n =int(input())
-while n>=0:
-    print(n,end=" ")
-    n-=1
+a=int(input())
+b=int(input())
+avg=(a+b)/2
+print(avg)
