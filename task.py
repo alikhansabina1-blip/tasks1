@@ -1,5 +1,3 @@
-day= input()
-if day=="суббота" or day=="воскресенье":
-    print("выходной")
-else:
-    print("работа")
+n=int(input())
+if n %3==0:
+    print("да")
