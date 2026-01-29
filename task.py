@@ -1,5 +1,4 @@
-word=input()
-if len(word)>5:
-    print("длинное")
-else:
-    print("короткое")
+n=int(input())
+while n<100:
+    n= n*2
+print(n)
