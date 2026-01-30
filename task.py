@@ -1,2 +1,3 @@
 word = input()
-print(f"Первая буква: {word[0]}")
+if word[0] == "а":
+    print("Начинается на А")
